@@ -16,7 +16,6 @@ Performance, scalability and energy efficiency on multicore and distributed-memo
 | [UPC_berkeley_remake](https://github.com/lagraviereScience/UPC_berkeley_remake) | Berkeley UPC built entirely from source on a current Linux, with a local UPC-to-C translator |
 | [spmvDatasetBrowser](https://github.com/lagraviereScience/spmvDatasetBrowser) | Format notes, generator and browser for sparse matrix-vector multiplication datasets |
 | [linuxinsvg](https://github.com/lagraviereScience/linuxinsvg) | A complete Linux virtual machine inside a single SVG file ([try it](https://linuxsvg.lagraviere.science)) |
-| [timelineGuesser](https://github.com/lagraviereScience/timelineGuesser) | A history chronology game: place events on a timeline ([play](https://timeline.kouskous.stream)) |
 | [wsip](https://github.com/lagraviereScience/wsip) | "What Should I Play": game recommendations from your Steam library |
 
 ## Self-hosting
