@@ -1,4 +1,4 @@
-# Hi, I'm Jeremie
+# Hi, I'm Jérémie
 
 **Programmer Scientist.** I like understanding how things work down to the machine, then making them run faster, or making them run somewhere they were never meant to.
 
